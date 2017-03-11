@@ -1,3 +1,5 @@
-# Навигация
-* [Phaser](http://phaser.io/)
+# Phaser
+* [API движка](Phaser/Api)
+
+# Игра
 * [Игра](Game)
