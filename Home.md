@@ -2,4 +2,5 @@
 * [API движка](Phaser_Api)
 
 # Игра
-* [Игра](Game)
+* [Игроки](Game_Player)
+* [Окружение](Game_World)
