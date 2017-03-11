@@ -1,5 +1,5 @@
 # Phaser
-* [API движка](Phaser/Api)
+* [API движка](Phaser_Api)
 
 # Игра
 * [Игра](Game)
