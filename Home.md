@@ -5,3 +5,6 @@
 * [Игроки](Game_Player)
 * [Окружение](Game_World)
 * [Сервер](Game_Server)
+
+# Разное
+* [Правила](Wiki_Rule)
