@@ -1,8 +1,8 @@
 ### Конструктор
 **new Game(width, height, renderer, parent, state)**
 
-* **width**
-* **height**
+* **width** - ширина
+* **height** - высота
 * **renderer** - режим визуализации (Phaser.AUTO will auto-detect, Phaser.WEBGL, Phaser.CANVAS, Phaser.HEADLESS )
 * **parent** - DOM-элемент который будет выступать в качестве холста
 * **state** - ассоциативный массив, в котором передаются обработчики событий (preload, create, update, render)
