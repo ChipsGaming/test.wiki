@@ -10,10 +10,9 @@
 * [Сервер](Game_Server)
 
 # Phaser
-* [API движка](Phaser_Api)
 * [Game](Phaser_Game) - фасад игры
 * [Loader](Phaser_Loader) - загрузка ресурсов
-* [Cache](Phaser_Cache) - хранилище ресурсов
+* [Cache](Phaser_Cache) - хранилище загруженных ресурсов
 
 # Разное
 * [Правила](Wiki_Rule)
