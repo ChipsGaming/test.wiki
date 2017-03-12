@@ -39,9 +39,10 @@
 * TileSprite
 
 ### Анимации
-* Frame
-* Animation
-* AnimationManager
+* [Frame](Phaser_Frame) - фрейм
+* [FrameData](Phaser_FrameData) - коллекция фреймов, входящих в анимацию
+* [Animation](Phaser_Animation) - конфигурация анимации
+* [AnimationManager)(Phaser_AnimationManager) - менеджер анимаций спрайта, позволяющий добавлять, исполнять и обновлять анимации
 
 ## Физика
 * P2
