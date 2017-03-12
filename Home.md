@@ -11,6 +11,7 @@
 
 # Phaser
 * [Game](Phaser_Game) - фасад игры
+* [State](Phaser_State) - состояние игрового мира
 
 ## Ресурсы
 * [Loader](Phaser_Loader) - загрузка ресурсов
