@@ -1,4 +1,4 @@
-![Модель](http://www.plantuml.com/plantuml/png/2ov9BCbC3YueoYn9LT0jBT2jiLC8o4WiJYtIWmXoSINd91ONAxXKvYNcmbHMSoae5AUM10Crfsg0IKsWI3fCH5F1IW7CughbuaBHYDqAi5e5tPJyyZnTBLIR0000)
+![Модель](http://www.plantuml.com/plantuml/png/2ov9BCbC3YueoYn9LT0jBT2jiLC8o4WiJYtIWmXoSINd91ONAmG35QPMSoae5AUMQ1GKvHVeA9GbvfIcQWA5qg52cWfM2hwP5QafNBKmRIwLUOcvC0kWsi56QO19g6w824Wxc0NIZg8Hkyl0QXLqK_BBytIrK6q20000)
 
 # StaticSprite
 Неизменяемые спрайты.
