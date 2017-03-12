@@ -2,5 +2,5 @@
 
 * [Игра](Game)
 * [Phaser](Phaser)
-* Eureca
+* [Eureca](Eureca)
 * [Разное](Wiki)
