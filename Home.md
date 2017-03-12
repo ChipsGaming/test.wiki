@@ -22,8 +22,15 @@
 * Events
 
 ### Геометрические примитивы
+* Point
+* Line
+* Rectangle
+* Circle
+* Ellipse
+* Polygon
 
 ### Текст
+* Text
 
 ### Изображения
 * Image
@@ -31,12 +38,21 @@
 * TileSprite
 
 ### Анимации
+* Frame
+* Animation
+* AnimationManager
 
 ## Физика
+* P2
 
 ## Звук
+* Sound
+* SoundManager
 
 ## Обработка ввода
+* Input
+* Mouse
+* Keyboard
 
 # Разное
 * [Правила](Wiki_Rule)
