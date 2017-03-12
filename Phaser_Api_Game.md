@@ -1,3 +1,14 @@
+### Конструктор
+**new Game(width, height, renderer, parent, state)**
+
+* **width**
+* **height**
+* **renderer** - режим визуализации (Phaser.AUTO will auto-detect, Phaser.WEBGL, Phaser.CANVAS, Phaser.HEADLESS )
+* **parent** - DOM-элемент который будет выступать в качестве холста
+* **state** - ассоциативный массив, в котором передаются обработчики событий (preload, create, update, render)
+
+ `var game=new Phaser.Game (800,600, Phaser.AUTO, '', {preload: preload, create:create, update:update});`
+
 ### Загрузка внешнего контента (картинки, звуки, текстурные карты и т.д.)
 **Phaser.Game.load.image(key, url, overwrite) : Phaser.Loader** -загрузка изображения по ссылке
 
