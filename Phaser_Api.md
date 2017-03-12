@@ -1,3 +1,3 @@
-**Конструктор**
+#Классы
 
-new Game(width, height, renderer, parent, state, transparent, antialias, physicsConfig)
+* [Game](Phaser_Api_Game)
