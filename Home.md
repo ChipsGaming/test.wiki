@@ -10,6 +10,7 @@
 * [Сервер](Game_Server)
 
 # Phaser
+[Правила редактирования раздела](Phaser_Rules).
 * [Game](Phaser_Game) - фасад игры
 * [State](Phaser_State) - состояние игрового мира
 
