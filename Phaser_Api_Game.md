@@ -7,7 +7,7 @@
 * **parent** - DOM-элемент который будет выступать в качестве холста
 * **state** - ассоциативный массив, в котором передаются обработчики событий (preload, create, update, render)
 
- `var game=new Phaser.Game (800,600, Phaser.AUTO, '', {preload: preload, create:create, update:update});`
+`var game=new Phaser.Game (800,600, Phaser.AUTO, '', {preload: preload, create:create, update:update});`
 
 
 ### Загрузка внешнего контента (картинки, звуки, текстурные карты и т.д.)
