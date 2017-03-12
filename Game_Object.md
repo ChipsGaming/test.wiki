@@ -4,7 +4,6 @@
 Неизменяемые спрайты.
 
 # DynamicSprite
-Изменяемые спрайты использующие объект State в качестве хранилища состояния.
+Изменяемые спрайты.
 
-* setState - обновление состояния спрайта, вызывающее перерисовку
-* getState - получение текущего состояния спрайта
+![Изменение состояния](http://www.plantuml.com/plantuml/png/SwdCIypDJ0ukACeiILNGjLC8BaaiIVLDp4jCJorIi58eBKW1yZN0effSA990nSuvcQbv9K1bHQc5fQd59J1rK75TJFE2KeiBylEAKy726EQveBW6P6nUIcgH1eecJG00)
