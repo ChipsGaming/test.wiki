@@ -42,8 +42,8 @@
 [Модель](http://www.plantuml.com/plantuml/png/SypBp4qioSpFyqtCIqnFBL9GCbHIq4t9By_JrL88BYZAB4dbSeIfKL3IGaWwekdaSYjAp4rrIIn9H343hWmYZs84N0S0)
 * [Frame](Phaser_Frame) - фрейм
 * [FrameData](Phaser_FrameData) - коллекция фреймов, входящих в анимацию
-* [Animation](Phaser_Animation) - конфигурация анимации
-* [AnimationManager](Phaser_AnimationManager) - менеджер анимаций спрайта, позволяющий добавлять, исполнять и обновлять анимации
+* [Animation](Phaser_Animation) - анимация спрайта
+* [AnimationManager](Phaser_AnimationManager) - совокупность доступных анимаций спрайта
 
 ## Физика
 * P2
