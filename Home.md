@@ -39,6 +39,7 @@
 * TileSprite
 
 ### Анимации
+[Модель](http://www.plantuml.com/plantuml/png/SypBp4qioSpFyqtCIqnFBL9GCbHIq4t9By_JrL88BYZAB4dbSeIfKL3IGaWwekdaSYjAp4rrIIn9H343hWmYZs84N0S0)
 * [Frame](Phaser_Frame) - фрейм
 * [FrameData](Phaser_FrameData) - коллекция фреймов, входящих в анимацию
 * [Animation](Phaser_Animation) - конфигурация анимации
