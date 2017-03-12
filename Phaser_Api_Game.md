@@ -9,6 +9,7 @@
 
  `var game=new Phaser.Game (800,600, Phaser.AUTO, '', {preload: preload, create:create, update:update});`
 
+
 ### Загрузка внешнего контента (картинки, звуки, текстурные карты и т.д.)
 **Phaser.Game.load.image(key, url, overwrite) : Phaser.Loader** -загрузка изображения по ссылке
 
