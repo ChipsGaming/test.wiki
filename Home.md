@@ -11,7 +11,8 @@
 
 # Phaser
 * [Game](Phaser_Game) - фасад игры
-Ресурсы:
+
+## Ресурсы
 * [Loader](Phaser_Loader) - загрузка ресурсов
 * [Cache](Phaser_Cache) - хранилище загруженных ресурсов
 
