@@ -6,4 +6,4 @@
 # DynamicSprite
 Изменяемые спрайты.
 
-![Изменение состояния](http://www.plantuml.com/plantuml/png/SwdCIypDJ0ukACeiILNGjLC8BaaiIVLDp4jCJorIi58eBKW1yZN0effSA990nSuvcQbv9K1bHQc5fQd59J1rK75TJFE2KeiBylEAKy726EQveBW6P6nUIcgH1eecJG00)
+![Изменение состояния](http://www.plantuml.com/plantuml/png/SwdCIypDJ0ukACeiILNGjLC8BaaiIVLDp4jCJorIi58eBKW1yZN0effSA990nSuvcQbv9K1bHQc5fQd59J1rK75TJFEAGLm5MuMWrEA2_BpYLB0qXhbeclBpGY7Em7I12uhxGGx9Iqajqa0nNXC0)
