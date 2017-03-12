@@ -31,3 +31,16 @@
 Для загрузки ресурсов используется группа методов audio, video, image и т.д.
 
 `loader.image('star', 'img/star.png');`
+
+# Трансформация URL
+
+Для преобразования URL адреса ресурса в целевой (по которому будет выполняться загрузка ресурса), используется метод transformUrl.
+
+`var url = loader.transformUrl('img/star.png');`
+
+# Статистика
+
+* totalLoadedFiles - количество загруженных ресурсов
+* totalLoadedPacks - количество загруженных пакетов
+* totalQueuedFiles - количество очередей загрузки ресурсов
+* totalQueuedPacks - количество очередей загрузки пакетов
