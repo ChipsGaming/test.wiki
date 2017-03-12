@@ -26,6 +26,8 @@
 * onLoadComplete - окончание загрузки очереди ресурсов
 * onLoadStart - старт загрузки очереди ресурсов
 
+`loader.onFileComplete.add(function(){...});`
+
 # Загрузка ресурсов
 
 Для загрузки ресурсов используется группа методов audio, video, image и т.д.
